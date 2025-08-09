@@ -1,0 +1,54 @@
+{
+	"configurations": [
+		{
+			"type": "java",
+			"name": "StartClients",
+			"request": "launch",
+			"mainClass": "com.ansbeno.StartClients",
+			"projectName": "chat-room_a9c24cb6"
+		},
+		{
+			"type": "java",
+			"name": "StartServer",
+			"request": "launch",
+			"mainClass": "com.ansbeno.StartServer",
+			"projectName": "chat-room_a9c24cb6"
+		},
+		{
+			"type": "java",
+			"name": "StartServer",
+			"request": "launch",
+			"mainClass": "com.ansbeno.StartServer",
+			"projectName": "chat-room_9c6d827c"
+		},
+		{
+			"type": "java",
+			"name": "StartClients",
+			"request": "launch",
+			"mainClass": "com.ansbeno.StartClients",
+			"projectName": "chat-room_9c6d827c"
+		},
+		{
+			"type": "java",
+			"name": "App",
+			"request": "launch",
+			"mainClass": "com.ansbeno.App",
+			"projectName": "chat-room_9c6d827c"
+		},
+		{
+			"type": "java",
+			"name": "Server",
+			"request": "launch",
+			"mainClass": "com.ansbeno.Server",
+			"projectName": "chat-room_9c6d827c"
+		},
+		{
+			"type": "java",
+			"name": "CodeLens (Launch) - App",
+			"request": "launch",
+			"mainClass": "com.test.maven.App",
+			"console": "internalConsole",
+			"projectName": "my.app"
+		}
+	]
+}
